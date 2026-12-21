@@ -12,8 +12,27 @@ To write a **NumPy** program that deletes the second column from a given 2D arra
 
 ## 🧾 Program
 
-Add code here
+import numpy as np
+
+
+import numpy as np
+
+
+arr = np.array([
+    [10, 20, 30],
+    [40, 50, 60],
+    [70, 80, 90]
+])
+
+
+arr[:, 1] = [100, 200, 300]
+
+
+print("Modified Array:")
+print(arr)
 
 ## Output
+<img width="457" height="132" alt="image" src="https://github.com/user-attachments/assets/52291c87-7832-44a4-af47-1a9af973e286" />
 
 ## Result
+Program has been executed successfully
