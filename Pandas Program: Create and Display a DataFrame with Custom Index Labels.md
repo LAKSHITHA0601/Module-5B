@@ -17,8 +17,24 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 ---
 
 ## 💻 Program
-Add code here
+import pandas as pd
+
+
+data = {
+    'Name': ['Vijay', 'Ajith', 'Surya'],
+    'Age': [25, 30, 28],
+    'City': ['Chennai', 'Madurai', 'Coimbatore']
+}
+
+
+df = pd.DataFrame(data, index=['A', 'B', 'C'])
+
+
+print("DataFrame with Custom Index:")
+print(df)
 
 ## Output
+<img width="305" height="187" alt="image" src="https://github.com/user-attachments/assets/21df433e-ef0c-45ef-9213-c82343a3255a" />
 
 ## Result
+Program has been executed successfully.
